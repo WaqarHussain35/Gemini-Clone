@@ -1,0 +1,111 @@
+:root {
+  --color: #f0f4f9;
+}
+.sidebar {
+  /* font-family: "Outfit", sans-serif; */
+  min-height: 100vh;
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--color);
+  padding: 25px 15px;
+  overflow-y: hidden;
+  animation: animate 1.15s forwards linear;
+}
+
+@keyframes animate {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+.sidebar img {
+  width: 22px;
+}
+
+.top {
+  overflow-y: hidden;
+}
+
+.sidebar .menu {
+  display: block;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: all 0.4s linear;
+}
+
+.sidebar .new-chat {
+  margin-top: 10px;
+  display: inline-flex;
+  text-align: center;
+  gap: 10px;
+  padding: 10px 10px;
+  background-color: #e6eaf1;
+  cursor: pointer;
+  border-radius: 50px;
+  font-size: 14px;
+  color: gray;
+}
+
+.sidebar .new-chat p {
+  margin-top: 10px;
+}
+
+.sidebar .recent {
+  display: flex;
+  flex-direction: column;
+  overflow-y: hidden;
+  animation: fadeIn 1.3s forwards linear;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.sidebar .recent-tittle {
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+.sidebar .recent-entry {
+  display: flex;
+  align-items: start;
+  overflow-y: hidden;
+  gap: 10px;
+  padding: 10px;
+  padding-right: 40px;
+  border-radius: 50px;
+  color: #282828;
+  cursor: pointer;
+}
+.sidebar .recent-entry:hover {
+  background-color: #e2e6eb;
+}
+
+.sidebar .bottom {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar .bottom-item {
+  padding-right: 10px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  html {
+    font-size: 60%;
+  }
+
+  .sidebar {
+    display: none;
+  }
+}
